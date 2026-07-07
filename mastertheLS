@@ -1,0 +1,2 @@
+#!/bin/bash
+ls -tu | grep -v '^\.' | tr '\n' ',' | sed 's/,$//'
